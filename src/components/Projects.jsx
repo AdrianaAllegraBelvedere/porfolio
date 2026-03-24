@@ -50,11 +50,8 @@ function Projects() {
       <div className="container">
         <div className="projects__header">
           <p className="projects__eyebrow">Proyectos</p>
-          <h2 className="projects__title">Algunos trabajos y prácticas</h2>
-          <p className="projects__intro">
-            Una selección de proyectos donde trabajé interfaz, estructura,
-            componentes y consumo de datos, combinando desarrollo web y diseño visual.
-          </p>
+          <h2 className="projects__title">Algunos de mis trabajos</h2>
+          
         </div>
 
         <div className="projects__grid">

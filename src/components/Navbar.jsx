@@ -23,7 +23,7 @@ function Navbar() {
 
           <a
             className="navbar__cta"
-            href="https://wa.me/54911XXXXXXXX"
+            href="https://wa.me/5491163063849"
             target="_blank"
             rel="noreferrer"
           >
@@ -84,7 +84,7 @@ function Navbar() {
         <div className="navbarMobile__footer">
           <a
             className="navbarMobile__cta"
-            href="https://wa.me/54911XXXXXXXX"
+            href="https://wa.me/5491163063849"
             target="_blank"
             rel="noreferrer"
             onClick={closeMenu}

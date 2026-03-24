@@ -23,10 +23,6 @@ function Hero() {
             <a href="#projects" className="btn btn-primary">
               Ver proyectos
             </a>
-
-            <a href="#contact" className="btn btn-secondary">
-              Pedir propuesta
-            </a>
           </div>
         </div>
 

@@ -1,0 +1,126 @@
+.profile {
+  padding: 110px 20px 120px;
+  background: linear-gradient(180deg, #fff7fb 0%, #f9f2f6 100%);
+}
+
+/* HEADER */
+
+.profile__header {
+  max-width: 720px;
+  margin-bottom: 40px;
+}
+
+.profile__eyebrow {
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #8f7b8d;
+  margin-bottom: 10px;
+}
+
+.profile__title {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  color: #251a2f;
+  margin-bottom: 12px;
+}
+
+.profile__intro {
+  color: #6d5a70;
+  line-height: 1.6;
+}
+
+/* GRID */
+
+.profile__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+/* CARDS */
+
+.profileCard {
+  padding: 26px;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 20px 44px rgba(53, 32, 58, 0.08);
+}
+
+.profileCard h3 {
+  margin-bottom: 16px;
+  color: #251a2f;
+}
+
+/* EXPERIENCIA */
+
+.profileItem strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.profileItem span {
+  font-size: 0.9rem;
+  color: #7a687c;
+}
+
+.profileItem ul {
+  margin-top: 12px;
+  padding-left: 18px;
+  line-height: 1.6;
+}
+
+/* LISTA SIMPLE */
+
+.profileList {
+  padding-left: 18px;
+  line-height: 1.7;
+}
+
+/* HERRAMIENTAS */
+
+.profileCard--tools {
+  grid-column: 1 / -1;
+}
+
+.profileTools {
+  display: grid;
+  gap: 20px;
+}
+
+.profileTools__title {
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #5c4b5f;
+}
+
+.profileTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.profileTags span {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: linear-gradient(
+    135deg,
+    #f7d6e8 0%,
+    #f2d4f6 50%,
+    #d9eeff 100%
+  );
+  font-size: 0.9rem;
+  color: #4f4455;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .profile__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profileCard--tools {
+    grid-column: auto;
+  }
+}

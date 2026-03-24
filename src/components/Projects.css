@@ -1,0 +1,141 @@
+.projects {
+  position: relative;
+  padding: 100px 20px 110px;
+  background:
+    radial-gradient(circle at 10% 20%, rgba(255, 126, 182, 0.15), transparent 30%),
+    radial-gradient(circle at 85% 10%, rgba(205, 183, 255, 0.2), transparent 30%),
+    linear-gradient(180deg, #f7edf7 0%, #f3e6f2 100%);
+}
+
+.projects .container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* HEADER */
+
+.projects__header {
+  max-width: 620px;
+  margin-bottom: 28px;
+}
+
+.projects__title {
+  font-size: clamp(2.2rem, 4vw, 3rem);
+  margin-bottom: 10px;
+}
+
+.projects__intro {
+  font-size: 0.95rem;
+}
+
+/* GRID MÁS CHICA */
+
+.projects__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+/* CARD CHICA REAL */
+
+.projectCard {
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 14px 28px rgba(53, 32, 58, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  overflow: hidden;
+
+  max-width: 100%;
+}
+
+/* 🔑 CLAVE: imagen mucho más chica */
+
+.projectCard__imageWrap {
+  padding: 10px 10px 0;
+}
+
+.projectCard__image {
+  width: 100%;
+  height: 150px; /* antes 180/220 */
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+/* CONTENIDO MÁS COMPACTO */
+
+.projectCard__content {
+  padding: 14px;
+}
+
+.projectCard__content h3 {
+  font-size: 1.2rem;
+  margin-bottom: 6px;
+}
+
+.projectCard__content p {
+  font-size: 0.88rem;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+/* TAGS MÁS CHICAS */
+
+.projectCard__tags {
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.projectCard__tags span {
+  font-size: 0.75rem;
+  padding: 5px 9px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #f7d6e8, #d9eeff);
+}
+
+/* BOTONES MÁS PROLIJOS */
+
+.projectCard__actions {
+  display: flex;
+  gap: 8px;
+}
+
+.projectCard__actions a {
+  font-size: 0.8rem;
+  padding: 6px 12px;
+  border-radius: 999px;
+}
+
+/* BOTÓN PRINCIPAL */
+
+.projectCard__actions a:first-child {
+  background: linear-gradient(135deg, #ff7eb6, #e85595);
+  color: white;
+}
+
+/* BOTÓN SECUNDARIO */
+
+.projectCard__actions a:last-child {
+  background: white;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  color: #251a2f;
+}
+
+/* HOVER SUAVE */
+
+.projectCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 34px rgba(53, 32, 58, 0.12);
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .projects__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .projectCard__image {
+    height: 160px;
+  }
+}

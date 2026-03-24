@@ -1,0 +1,30 @@
+.serviceContact {
+  margin-top: 40px;
+}
+
+.serviceContact__title {
+  margin: 0 0 14px;
+  font-size: 1.3rem;
+  color: #251a2f;
+}
+
+.serviceContact__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 22px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.serviceContact__btn--primary {
+  background: linear-gradient(135deg, #ff7eb6, #e85595);
+  color: #fff;
+  box-shadow: 0 10px 22px rgba(232, 85, 149, 0.25);
+}
+
+.serviceContact__btn--primary:hover {
+  transform: translateY(-2px);
+}

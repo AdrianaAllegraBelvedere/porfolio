@@ -1,0 +1,31 @@
+:root {
+  --bg: #fff7fb;
+  --bg-soft: #fde7f3;
+  --pink: #ff7eb6;
+  --pink-dark: #e85595;
+  --lilac: #cdb7ff;
+  --lavender: #e9dcff;
+  --blue-soft: #cdefff;
+  --yellow-soft: #ffe9a8;
+  --mint: #d7f7e7;
+  --cream: #fff4ea;
+  --text: #2b2130;
+  --text-soft: #6d5a70;
+  --white: #ffffff;
+  --shadow: 0 12px 30px rgba(231, 120, 172, 0.18);
+  --radius-xl: 32px;
+  --radius-lg: 24px;
+  --radius-md: 18px;
+  --max-width: 1200px;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  color: var(--text);
+  background: linear-gradient(180deg, #fff7fb 0%, #fffaf4 100%);
+}
+
+h1, h2, h3, .display {
+  font-family: "Trebuchet MS", "Arial Rounded MT Bold", sans-serif;
+}
